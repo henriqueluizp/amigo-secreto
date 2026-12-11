@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+capturas/
+*.log
+.env*
+# dados locais das ferramentas
+.overclock-app/
+.codex/

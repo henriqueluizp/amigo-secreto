@@ -1,0 +1,2 @@
+/* Aviso que pisca entre uma eliminação e outra. */
+.palpite { position: absolute; left: 0; right: 0; bottom: 7.5vh; z-index: 4; font-weight: 800; font-size: clamp(14px, 2.4vmin, 32px); color: var(--agua); text-shadow: 0 0.2vmin 1vmin #000; visibility: hidden; pointer-events: none; }

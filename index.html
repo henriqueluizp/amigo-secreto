@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amigo Secreto — a grande revelação</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="fundo" aria-hidden="true"></div>
+    <canvas id="poeira" aria-hidden="true"></canvas>
+    <div class="holofotes" aria-hidden="true"><i></i><i></i></div>
+
+    <main id="palco"></main>
+
+    <div class="cortina" aria-hidden="true"><i class="esq"></i><i class="dir"></i></div>
+    <div class="clarao" aria-hidden="true"></div>
+
+    <nav class="controles">
+      <button type="button" data-acao="voltar" aria-label="Voltar"></button>
+      <div class="medidor" aria-label="Nível de suspense"><span>Suspense</span><b><i></i></b></div>
+      <button type="button" data-acao="som" aria-label="Ligar ou desligar o som"></button>
+      <button type="button" data-acao="tela" aria-label="Tela cheia"></button>
+      <button type="button" data-acao="avancar" aria-label="Avançar"></button>
+    </nav>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

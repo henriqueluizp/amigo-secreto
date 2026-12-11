@@ -1,0 +1,26 @@
+.transicao { position: fixed; inset: 0; z-index: 50; overflow: hidden; pointer-events: none; }
+.transicao b { position: absolute; left: 0; right: 0; height: 50.5%; background: #000; transform: scaleY(0); }
+.transicao b.cima { top: 0; transform-origin: top; }
+.transicao b.baixo { bottom: 0; transform-origin: bottom; }
+
+.tv canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; opacity: 0; }
+.tv .faixa { position: absolute; left: 0; right: 0; top: -10%; height: 7vh; opacity: 0; background: linear-gradient(transparent, #fff 40%, var(--agua) 55%, var(--rosa) 70%, transparent); }
+.tv s { position: absolute; left: 0; right: 0; top: calc(50% - 0.4vh); height: 0.8vh; background: #fff; box-shadow: 0 0 4vh 1vh #bfefff; opacity: 0; }
+
+.cacos svg { width: 100%; height: 100%; overflow: visible; }
+.cacos polygon { stroke: #dff8ff; stroke-width: 2; stroke-linejoin: round; }
+.cacos polyline { fill: none; stroke: #fff; stroke-width: 3; filter: drop-shadow(0 0 4px var(--agua)); }
+
+.tunel { display: grid; place-items: center; }
+.tunel i { grid-area: 1 / 1; width: 24vmin; height: 24vmin; border-radius: 50%; border: 1.6vmin solid var(--ouro); box-shadow: 0 0 4vmin var(--rosa), inset 0 0 4vmin var(--rosa); transform: scale(0); }
+.tunel i:nth-child(3n) { border-color: var(--rosa); }
+.tunel i:nth-child(3n + 2) { border-color: var(--agua); }
+
+.foto-flash .visor { position: absolute; inset: 14vmin; opacity: 0; }
+.foto-flash .visor i { position: absolute; width: 10vmin; height: 10vmin; border: 0 solid #fff; filter: drop-shadow(0 0 1vmin #000); }
+.foto-flash .visor i:nth-child(1) { top: 0; left: 0; border-top-width: 1vmin; border-left-width: 1vmin; }
+.foto-flash .visor i:nth-child(2) { top: 0; right: 0; border-top-width: 1vmin; border-right-width: 1vmin; }
+.foto-flash .visor i:nth-child(3) { bottom: 0; left: 0; border-bottom-width: 1vmin; border-left-width: 1vmin; }
+.foto-flash .visor i:nth-child(4) { bottom: 0; right: 0; border-bottom-width: 1vmin; border-right-width: 1vmin; }
+.foto-flash .visor span { position: absolute; inset: 0; margin: auto; width: 12vmin; height: 12vmin; border: 0.5vmin solid var(--ouro); border-radius: 50%; }
+.foto-flash s { position: absolute; inset: 0; background: #fff; opacity: 0; }

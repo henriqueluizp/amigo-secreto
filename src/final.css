@@ -1,0 +1,13 @@
+.cena.final { isolation: isolate; gap: 2vh; }
+.final h2 { font-size: min(36vmin, 27vw); line-height: 1; text-transform: uppercase; }
+.final:has(.foto:not([hidden])) h2 { font-size: min(24vmin, 20vw); }
+.final:has(.foto:not([hidden])) .foto { width: 24vmin; height: 24vmin; }
+
+.festa { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.festa.atras { z-index: -1; }
+.festa canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.festa.clarao-ouro { z-index: 8; opacity: 0; mix-blend-mode: screen; background: radial-gradient(ellipse at center, #ffc53d22 20%, #ffc53d 100%); }
+.racha { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: #fff4e0; stroke-width: 0.5vmin; stroke-linejoin: bevel; filter: drop-shadow(0 0.5vmin 0 #000) drop-shadow(0 0 1.5vmin #ffc53d); }
+.racha path { stroke-dasharray: 1; }
+.caco { position: absolute; width: 2.6vmin; height: 2.6vmin; margin: -1.3vmin; background: linear-gradient(135deg, #fff4e0, #a86f00); clip-path: polygon(20% 0, 100% 30%, 70% 100%, 0 65%); }
+.final.explodiu :is(.chamada, .mensagem) { text-shadow: 0 0.08em 0.3em #000; }

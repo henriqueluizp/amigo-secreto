@@ -1,0 +1,51 @@
+/* 13 nomes: em telas deitadas a grade usa 5 colunas para caber com folga. */
+@media (min-aspect-ratio: 5/4) {
+  .suspeitos ul { grid-template-columns: repeat(5, min(27vmin, 17vw)); }
+}
+
+/* Palco das eliminações temáticas: ocupa tudo acima da frase. */
+.palco { position: absolute; left: 0; right: 0; top: 0; z-index: 4; padding: 2vh 2vw; pointer-events: none; }
+.palco svg { display: block; width: 100%; height: 100%; overflow: visible; font-family: var(--display); }
+.palco text { text-anchor: middle; dominant-baseline: central; }
+
+/* Enfeite de designer no cartão da finalista. */
+.finalista { position: relative; }
+.design { position: absolute; inset: 0; pointer-events: none; font-family: var(--texto); visibility: hidden; }
+.suspeitos.acabou .design { animation: aparece-design 0.5s 2.8s both; }
+@keyframes aparece-design { from { visibility: visible; opacity: 0; transform: scale(1.3); } to { visibility: visible; opacity: 1; transform: scale(1); } }
+.guia { position: absolute; border: 0 dashed #ff4df0; opacity: 0.85; }
+.guia-h { left: -4vmin; right: -4vmin; top: 50%; border-top-width: 0.25vmin; margin-top: 5.5vmin; }
+.guia-v { top: -5vmin; bottom: -5vmin; left: 50%; border-left-width: 0.25vmin; z-index: -1; }
+.selecao { position: absolute; inset: -2vmin; border: 0.35vmin solid #2f9bff; }
+.selecao b { position: absolute; width: 1.8vmin; height: 1.8vmin; margin: -0.9vmin; background: #fff; border: 0.3vmin solid #2f9bff; }
+.selecao b:nth-child(1) { left: 0; top: 0; }
+.selecao b:nth-child(2) { left: 50%; top: 0; }
+.selecao b:nth-child(3) { left: 100%; top: 0; }
+.selecao b:nth-child(4) { left: 0; top: 50%; }
+.selecao b:nth-child(5) { left: 100%; top: 50%; }
+.selecao b:nth-child(6) { left: 0; top: 100%; }
+.selecao b:nth-child(7) { left: 50%; top: 100%; }
+.selecao b:nth-child(8) { left: 100%; top: 100%; }
+.medida { position: absolute; left: -2vmin; bottom: calc(100% + 2.4vmin); padding: 0.1em 0.6em; font-size: 2.2vmin; font-weight: 700; color: #fff; background: #2f9bff; }
+.paleta { position: absolute; left: 0; right: 0; bottom: 2.5vmin; display: flex; justify-content: center; gap: 1vmin; }
+.paleta b { width: 3.6vmin; height: 3.6vmin; border-radius: 50%; border: 0.3vmin solid #fff; }
+
+/* Programador: a tela inteira vira um HUD verde (a frase fica por cima). */
+.hud-hacker { position: absolute; inset: 0; z-index: 3; pointer-events: none; background: repeating-linear-gradient(transparent 0 3px, rgb(57 255 106 / 0.07) 3px 4px), radial-gradient(ellipse at 50% 40%, transparent 35%, rgb(10 120 45 / 0.55)); }
+.hud-hacker i { position: absolute; width: 7vmin; height: 7vmin; border: 0 solid #39ff6a; filter: drop-shadow(0 0 1vmin #39ff6a); }
+.hud-hacker i:nth-child(1) { left: 1.5vmin; top: 1.5vmin; border-width: 0.6vmin 0 0 0.6vmin; }
+.hud-hacker i:nth-child(2) { right: 1.5vmin; top: 1.5vmin; border-width: 0.6vmin 0.6vmin 0 0; }
+.hud-hacker i:nth-child(3) { left: 1.5vmin; bottom: 1.5vmin; border-width: 0 0 0.6vmin 0.6vmin; }
+.hud-hacker i:nth-child(4) { right: 1.5vmin; bottom: 1.5vmin; border-width: 0 0.6vmin 0.6vmin 0; }
+.palco-hacker .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: 700; }
+.palco-hacker .cracha rect { fill: #39ff6a; }
+
+/* Enfeite de moda no cartão da finalista. */
+.costura { position: absolute; inset: 1.6vmin; border: 0.3vmin dashed rgb(255 244 224 / 0.75); border-radius: 2.4vmin; }
+.cabide { position: absolute; left: 50%; bottom: calc(100% - 0.4vmin); width: 11vmin; height: 5.5vmin; margin-left: -5.5vmin; fill: none; stroke: #fff4e0; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.fita-metrica { position: absolute; left: -2.5vmin; right: -2.5vmin; bottom: 2.4vmin; display: flex; justify-content: space-around; overflow: hidden; rotate: -2.5deg; padding: 1.4vmin 0 0.2vmin; font-size: 1.5vmin; font-weight: 800; color: #140a26; background: repeating-linear-gradient(90deg, #140a26 0 0.2vmin, transparent 0.2vmin 1.1vmin) top / 100% 1vmin no-repeat, #ffc53d; }
+.etiqueta-preco { position: absolute; right: -1vmin; top: -1vmin; width: 0; height: 0; transform-origin: 0 0; animation: balanca 1.8s ease-in-out infinite alternate; }
+.etiqueta-preco::before { content: ""; position: absolute; left: -0.15vmin; top: 0; width: 0.3vmin; height: 4vmin; background: #fff4e0; }
+.etiqueta-preco > span { position: absolute; top: 3.6vmin; left: -7vmin; width: 14vmin; display: grid; justify-items: center; padding: 2.4vmin 0 1vmin; font-size: 2.3vmin; font-weight: 800; color: #140a26; background: radial-gradient(circle at 50% 1.2vmin, #5e0824 0 0.6vmin, transparent 0.7vmin), #fff4e0; clip-path: polygon(25% 0, 75% 0, 100% 22%, 100% 100%, 0 100%, 0 22%); }
+.etiqueta-preco small { font-size: 1.3vmin; color: #b3123f; }
+@keyframes balanca { from { transform: rotate(-16deg); } to { transform: rotate(10deg); } }
